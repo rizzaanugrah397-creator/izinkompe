@@ -1,0 +1,1 @@
+var json_PointDesaWinong_69 = {"type":"FeatureCollection","name":"PointDesaWinong_69","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
