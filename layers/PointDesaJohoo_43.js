@@ -1,1 +1,0 @@
-var json_PointDesaJohoo_43 = {"type":"FeatureCollection","name":"PointDesaJohoo_43","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
