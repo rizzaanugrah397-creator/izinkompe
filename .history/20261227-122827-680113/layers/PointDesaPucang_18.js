@@ -1,1 +1,0 @@
-var json_PointDesaPucang_18 = {"type":"FeatureCollection","name":"PointDesaPucang_18","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
